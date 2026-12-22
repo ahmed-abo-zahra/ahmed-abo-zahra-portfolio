@@ -27,7 +27,7 @@ export default function Home() {
           <div className="build-system">
             <div className="system-spine" aria-hidden="true"><span /></div>
             <div className="build-layer layer-interface"><span className="system-number">01</span><div><span className="layer-label">Interface</span><strong>Clarity on every screen.</strong><p>Responsive layouts · Arabic RTL · Considered motion</p><div className="interface-lines" aria-hidden="true"><i /><i /><i /></div></div></div>
-            <div className="build-layer layer-logic"><span className="system-number">02</span><div><span className="layer-label">Application</span><strong>Purpose behind every action.</strong><p>Backend APIs · Sessions · Validated workflows</p><div className="system-flow" aria-hidden="true"><span>Input</span><i /><span>Validate</span><i /><span>Respond</span></div></div></div>
+            <div className="build-layer layer-logic"><span className="system-number">02</span><div><span className="layer-label">Application</span><strong>Purpose behind every action.</strong><p>REST APIs · PostgreSQL · Secure sessions</p><div className="system-flow" aria-hidden="true"><span>Input</span><i /><span>Validate</span><i /><span>Respond</span></div></div></div>
             <div className="build-layer layer-data"><span className="system-number">03</span><div><span className="layer-label">Delivery</span><strong>Care beyond the build.</strong><p>Browser testing · SEO structure · Deployment</p><div className="delivery-rule" aria-hidden="true"><span /><span /><span /></div></div></div>
           </div>
           <div className="scene-footer">One connected experience.<span>Design → Develop → Deliver</span></div>
@@ -42,7 +42,7 @@ export default function Home() {
         <div className="hero-copy">
           <p className="eyebrow">Ahmed Abo Zahra — Full-Stack Web Developer · React &amp; Next.js</p>
           <h1>Designed with care.<br />Built to work.</h1>
-          <p className="intro">I design and build full-stack web experiences with React, Next.js, and TypeScript — from responsive Arabic RTL interfaces to backend APIs, authenticated dashboards, and data workflows.</p>
+          <p className="intro">I build complete web applications with React, Next.js, TypeScript, and PostgreSQL, from Arabic and English interfaces to the APIs, dashboards, and database logic behind them.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#work">View my work <span aria-hidden="true">↗</span></a>
             <a className="button button-secondary" href="#contact">Discuss your project <ContactIcon name="chat" /></a>
@@ -58,7 +58,7 @@ export default function Home() {
         <div className="section-heading">
           <p className="eyebrow">Selected work <span className="work-count">{String(projects.length).padStart(2, "0")} projects · Built independently</span></p>
           <h2 id="work-title">Three projects.<br />Three different strengths.</h2>
-          <p>From a store and its operations to a business presence and an Arabic-first experience. I designed and developed each project independently; the case studies explain what works and how it was built.</p>
+          <p>A multi-partner store, a live company website, and an Arabic-first landing page. I designed and built each one myself, and the case studies show how.</p>
         </div>
         <div className="exhibits">
           {projects.map((project) => (
@@ -83,16 +83,16 @@ export default function Home() {
         <header><p className="eyebrow">How I can contribute</p><h2 id="services-title">From the first screen<br />to the logic behind it.</h2><p>Frontend craft and practical application development, brought together in one build.</p></header>
         <div className="service-grid">{[
           ["Interface & motion", "Responsive React and Next.js interfaces, Arabic RTL layouts, accessible navigation, and scroll motion that guides attention."],
-          ["Backend & workflows", "Next.js APIs, signed sessions, ownership checks, and server-side validation for product, cart, and order workflows."],
-          ["Data & integration", "API integration and product/order models, with Supabase database and storage integration documented in the ASO case study."],
-          ["Testing & delivery", "Browser and mobile checks, semantic page structure, search metadata, and Git-based deployment with Vercel."],
+          ["Backend & workflows", "REST APIs, signed sessions, ownership checks, and server-side validation for products, carts, and orders."],
+          ["Data & integration", "PostgreSQL schemas, migrations, transactions, and row-level security with Supabase, shown in the ASO CLO case study."],
+          ["Testing & delivery", "Automated tests with Playwright and Node.js, browser and mobile checks, search metadata, and deployment with Vercel."],
         ].map(([title, description], index) => <article key={title}><span className="eyebrow">0{index + 1}</span><h3>{title}</h3><p>{description}</p></article>)}</div>
       </section>
       <Process />
 
       <section className="about" id="about" aria-labelledby="about-title">
         <figure className="about-portrait"><div className="portrait-wrap"><Image src="/images/portrait/ahmed-abo-zahra.jpg" alt="Ahmed Abo Zahra" fill sizes="(max-width: 760px) 100vw, 34vw" /></div><figcaption>Ahmed Abo Zahra <span>Developer · Egypt</span></figcaption></figure>
-        <div><p className="eyebrow">The person behind the work</p><h2 id="about-title">Curious by nature.<br />Careful by design.</h2><p>I&apos;m Ahmed, a full-stack web developer working with React, Next.js, and TypeScript and Computer Science &amp; Engineering student at New Mansoura University. I turn ideas into usable websites, taking ownership of the design, implementation, and testing. I’m looking for a full-stack or frontend development role where I can contribute and keep learning.</p><p>I care about the experience before the click, and the details that make it work afterwards.</p><dl className="about-facts"><div><dt>Education</dt><dd>Computer Science &amp; Engineering<br />Expected graduation · 2028</dd></div><div><dt>Experience</dt><dd>Freelance · 2025–present<br />Creativa full-stack training · 2024</dd></div><div><dt>Languages</dt><dd>Arabic · Native<br />English · Working proficiency</dd></div></dl><a className="text-link" href="/Ahmed_Abo_Zahra_CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a></div>
+        <div><p className="eyebrow">The person behind the work</p><h2 id="about-title">Curious by nature.<br />Careful by design.</h2><p>I&apos;m Ahmed, a full-stack web developer and a Computer Science &amp; Engineering student at New Mansoura University. I have been freelancing since 2025, taking websites from the first conversation to a live URL. I’m looking for a full-stack or frontend role on a team that ships.</p><p>I care about the experience before the click, and the details that make it work afterwards.</p><dl className="about-facts"><div><dt>Education</dt><dd>Computer Science &amp; Engineering<br />Expected graduation · 2028</dd></div><div><dt>Experience</dt><dd>Freelance · 2025–present<br />Creativa full-stack training · 2024</dd></div><div><dt>Languages</dt><dd>Arabic · Native<br />English · Working proficiency</dd></div></dl><a className="text-link" href="/Ahmed_Abo_Zahra_CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a></div>
       </section>
 
       <section className="contact" id="contact" aria-labelledby="contact-title">

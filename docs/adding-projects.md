@@ -12,4 +12,4 @@ Run the complete suite with `QA_URL=http://localhost:3000 npm run test:e2e` agai
 
 ## Featured work and implementation evidence
 
-The homepage uses `featuredProjects`; all entries retain case routes and sitemap URLs. Set `featured: false` for supporting/archived projects. Optional `focus`, `status`, `workflow`, `evidence`, and `liveLabel` fields explain the project strength, release status, user journey, screenshot captions, and accurate link destination. ASO is a local Next.js demo; its public link is a separate frontend-only preview. Do not describe that preview as a live backend/dashboard.
+The homepage uses `featuredProjects`; all entries retain case routes and sitemap URLs. Set `featured: false` for supporting/archived projects. Optional `focus`, `status`, `workflow`, `evidence`, and `liveLabel` fields explain the project strength, release status, user journey, screenshot captions, and accurate link destination. The ASO public link is a separate frontend-only preview; the full application is in its repository. Do not describe that preview as a live backend/dashboard.
