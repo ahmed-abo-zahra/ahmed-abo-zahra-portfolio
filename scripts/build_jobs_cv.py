@@ -36,9 +36,9 @@ p('<b>Freelance Full-Stack Web Developer</b> | 2025 - Present')
 bullet('Deliver client websites from requirements and content structure through design, development, testing, and launch.')
 bullet('Work directly with clients as the only developer, turning business needs into a clear scope and a live product.')
 section('SELECTED PROJECTS')
-p('<b>ASO CLO | Multi-partner e-commerce platform</b> - '+link('Case study','https://ahmedabozahra.me/work/aso-clo')+' | '+link('Source code','https://github.com/ahmed-abo-zahra/OSA-CLO'),project)
+p('<b>ASO CLO | Multi-partner e-commerce platform</b> - '+link('Full demo','https://aso-clo-platform.vercel.app/')+' | '+link('Case study','https://ahmedabozahra.me/work/aso-clo')+' | '+link('Source code','https://github.com/ahmed-abo-zahra/OSA-CLO'),project)
 p('Next.js, React, TypeScript, PostgreSQL, Supabase, Tailwind CSS',small)
-bullet('Built a bilingual storefront, REST API, and one dashboard where three partners manage only their own products, orders, and balances.')
+bullet('Built a bilingual storefront, REST API, and three-partner dashboard, now used by the brand owners on their own private hosting; the public demo runs on sample data.')
 bullet('Wrote checkout as a single PostgreSQL transaction that locks stock, recalculates prices and discounts, and splits a mixed cart into one order per partner.')
 bullet('Added idempotency keys so a retried checkout cannot create a second order or deduct stock twice.')
 bullet('Protected data with signed expiring sessions, server-side ownership checks, row-level security, and rate limiting, backed by automated security tests.')
@@ -61,6 +61,6 @@ file=OUT/'Ahmed_Abo_Zahra_CV.pdf'
 SimpleDocTemplate(str(file),pagesize=A4,leftMargin=38,rightMargin=38,topMargin=28,bottomMargin=28,title='Ahmed Abo Zahra - Full-Stack Developer',author='Ahmed Abo Zahra').build(story)
 r=PdfReader(file);assert len(r.pages)==1,f'Expected one page, got {len(r.pages)}'
 urls=[a.get_object().get('/A',{}).get('/URI') for page in r.pages for a in page.get('/Annots',[])]
-assert len(urls)==9 and all(urls),urls
+assert len(urls)==10 and all(urls),urls
 for dst in [OUT/'Ahmed_Abo_Zahra_Jobs_CV.pdf',PUBLIC/file.name,PUBLIC/'Ahmed_Abo_Zahra_Jobs_CV.pdf']:shutil.copy2(file,dst)
-print('PASS: one-page jobs CV, nine link annotations',urls)
+print('PASS: one-page jobs CV, ten link annotations',urls)
