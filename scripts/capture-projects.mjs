@@ -2,8 +2,8 @@ import { chromium } from "playwright";
 
 const projects = [
   { slug: "easylink", url: "https://easylink-eg.com/" },
-  { slug: "qalb", url: "https://qalb-zaker.vercel.app/" },
-  { slug: "bookworm", url: "https://bookworm-iota-livid.vercel.app/" },
+  { slug: "qalb", url: "https://qalbzaker.vercel.app/" },
+  { slug: "bookworm", url: "https://bookworm-ashen.vercel.app/" },
 ];
 
 const browser = await chromium.launch({ headless: true });
