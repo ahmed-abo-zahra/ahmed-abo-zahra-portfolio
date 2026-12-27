@@ -10,7 +10,7 @@ const cormorant = Cormorant_Garamond({ variable: "--font-cormorant", subsets: ["
 
 export const metadata: Metadata = {
   title: "Ahmed Abo Zahra | Full-Stack Web Developer | React & Next.js",
-  description: "Ahmed Abo Zahra is a full-stack web developer building web applications with React, Next.js, TypeScript, and PostgreSQL, with particular care for Arabic RTL. See live projects and case studies.",
+  description: "Full-stack developer in Egypt building web apps with React, Next.js, TypeScript, and PostgreSQL, in Arabic and English. See live projects and case studies.",
   metadataBase: new URL("https://ahmedabozahra.me"),
   authors: [{ name: profile.name, url: profile.website }],
   twitter: { card: "summary_large_image" },

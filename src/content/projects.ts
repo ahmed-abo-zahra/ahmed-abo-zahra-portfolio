@@ -8,7 +8,6 @@ export type Project = {
   technologies: string[];
   roleDetails: string;
   keyFeatures: string[];
-  sourceUrl?: string;
   featured?: boolean;
   focus?: string;
   liveLabel?: string;
@@ -36,14 +35,13 @@ const projectEntries: Omit<Project, "number">[] = [
     role: "Solo designer & developer",
     technologies: ["Next.js", "React", "TypeScript", "PostgreSQL", "Supabase", "REST APIs"],
     liveUrl: "https://aso-clo-platform.vercel.app/", liveLabel: "Open the full demo",
-    sourceUrl: "https://github.com/ahmed-abo-zahra/OSA-CLO",
     image: "/images/projects/aso-hero.png", mobileImage: "/images/projects/aso-hero-mobile.png",
     imageAlt: "ASO CLO demo storefront with search, filters, and sample clothing products", tone: "aso",
     roleDetails: "I designed and built the whole application: the Arabic/English storefront, product discovery, cart, checkout, customer accounts, REST APIs, the partner dashboard, the PostgreSQL schema and its migrations, and the security tests.",
     keyFeatures: ["Arabic/English storefront with fuzzy search, category and price filters, and sorting", "Checkout that recalculates prices, discounts, and stock inside one PostgreSQL transaction", "Idempotency keys, so a retried checkout never creates a second order or deducts stock twice", "Carts with items from several partners split into one order per partner", "One dashboard for three partners, with products, orders, discounts, balances, and CSV import", "Signed, expiring admin sessions with ownership checked on the server and in the database", "Row-level security, rate limiting, and same-origin checks on write requests", "Order tracking that masks customer information"],
     challenge: "Three partners sell through one store. Shoppers need a single cart, while each partner must manage their own catalog and orders without seeing anyone else's.",
     approach: "The signed session decides which partner is acting; the browser never sends a partner ID that the server trusts. Checkout receives product IDs only, then a database function locks stock, validates variants and discounts, and creates the orders in one transaction. If any step fails, nothing is saved.",
-    outcome: "The brand's owners use the store on their own private hosting. The code is public, with 11 database migrations and automated tests for client IP trust, request security, order-tracking tokens, and redirects.",
+    outcome: "The brand's owners use the store on their own private hosting. It is backed by 11 database migrations and automated tests for client IP trust, request security, order-tracking tokens, and redirects.",
     status: "The brand's owners run the store on their own domain, hosting, and database. To protect their customers and sales figures, the public link is a separate full demo with sample data that resets daily. Place an order, then choose Try the partner dashboard to manage it; no password is needed. There is no online payment.",
     workflow: [
       {title: "Browse & choose", description: "Search or filter the catalog, choose a size and color, and add an available quantity to the cart."},
@@ -121,7 +119,6 @@ const projectEntries: Omit<Project, "number">[] = [
     mobileImage: "/images/projects/bookworm-hero-mobile.png",
     imageAlt: "Bookworm digital library homepage",
     tone: "bookworm",
-    sourceUrl: "https://github.com/ahmed-abo-zahra/bookworm-reader",
     detailImage: "/images/projects/bookworm-library.png",
     detailImageAlt: "Bookworm library with title and author search, language and topic filters, and book results",
     roleDetails: "This was my original idea and independent course capstone. I designed the interface and implemented the React application, Gutendex integration, reader, local persistence, and loading, error, and empty states myself.",

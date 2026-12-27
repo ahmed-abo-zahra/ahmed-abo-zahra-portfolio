@@ -9,10 +9,10 @@ OUT=Path(__file__).resolve().parents[2]/'output/cv'
 OUT.mkdir(parents=True, exist_ok=True)
 PUBLIC=OUT.parent.parent/'site/public'
 INK=HexColor('#163d35')
-body=ParagraphStyle('body',fontName='Helvetica',fontSize=9.3,leading=12.4,spaceAfter=3,textColor=HexColor('#202020'))
+body=ParagraphStyle('body',fontName='Helvetica',fontSize=9.2,leading=12,spaceAfter=2.6,textColor=HexColor('#202020'))
 project=ParagraphStyle('project',parent=body,spaceBefore=5)
 small=ParagraphStyle('small',parent=body,fontSize=8.8,leading=11.8)
-heading=ParagraphStyle('heading',parent=body,fontName='Helvetica-Bold',fontSize=10.3,textColor=INK,spaceBefore=8,spaceAfter=4)
+heading=ParagraphStyle('heading',parent=body,fontName='Helvetica-Bold',fontSize=10.3,textColor=INK,spaceBefore=7,spaceAfter=3)
 name=ParagraphStyle('name',parent=body,fontName='Helvetica-Bold',fontSize=24,leading=28,textColor=INK)
 title=ParagraphStyle('title',parent=body,fontName='Helvetica-Bold',fontSize=12,leading=17,spaceAfter=6)
 def link(label,url):return f'<link href="{url}" color="#163d35"><u>{label}</u></link>'
@@ -36,12 +36,15 @@ p('<b>Freelance Full-Stack Web Developer</b> | 2025 - Present')
 bullet('Deliver client websites from requirements and content structure through design, development, testing, and launch.')
 bullet('Work directly with clients as the only developer, turning business needs into a clear scope and a live product.')
 section('SELECTED PROJECTS')
-p('<b>ASO CLO | Multi-partner e-commerce platform</b> - '+link('Full demo','https://aso-clo-platform.vercel.app/')+' | '+link('Case study','https://ahmedabozahra.me/work/aso-clo')+' | '+link('Source code','https://github.com/ahmed-abo-zahra/OSA-CLO'),project)
+p('<b>ASO CLO | Multi-partner e-commerce platform</b> - '+link('Full demo','https://aso-clo-platform.vercel.app/')+' | '+link('Case study','https://ahmedabozahra.me/work/aso-clo'),project)
 p('Next.js, React, TypeScript, PostgreSQL, Supabase, Tailwind CSS',small)
 bullet('Built a bilingual storefront, REST API, and three-partner dashboard, now used by the brand owners on their own private hosting; the public demo runs on sample data.')
 bullet('Wrote checkout as a single PostgreSQL transaction that locks stock, recalculates prices and discounts, and splits a mixed cart into one order per partner.')
 bullet('Added idempotency keys so a retried checkout cannot create a second order or deduct stock twice.')
 bullet('Protected data with signed expiring sessions, server-side ownership checks, row-level security, and rate limiting, backed by automated security tests.')
+p('<b>AI content tool | Private client project</b>',project)
+p('Next.js, TypeScript, Node.js, PostgreSQL, Gemini API',small)
+bullet('Built an internal tool where AI drafts Facebook and LinkedIn posts, the business owner approves them, and approved posts are scheduled automatically.')
 p('<b>Easylink Telecom | Company website, client project</b> - '+link('Live website','https://easylink-eg.com/'),project)
 p('Next.js, React, TypeScript, Tailwind CSS, GSAP',small)
 bullet('Designed and built a 20-page website for a telecom and security systems provider, live on the company domain.')
@@ -58,9 +61,9 @@ p('<b>Creativa</b> | Full-Stack Web Development Summer Training | 2024')
 section('LANGUAGES')
 p('Arabic: Native | English: Good working proficiency')
 file=OUT/'Ahmed_Abo_Zahra_CV.pdf'
-SimpleDocTemplate(str(file),pagesize=A4,leftMargin=38,rightMargin=38,topMargin=28,bottomMargin=28,title='Ahmed Abo Zahra - Full-Stack Developer',author='Ahmed Abo Zahra').build(story)
+SimpleDocTemplate(str(file),pagesize=A4,leftMargin=38,rightMargin=38,topMargin=26,bottomMargin=24,title='Ahmed Abo Zahra - Full-Stack Developer',author='Ahmed Abo Zahra').build(story)
 r=PdfReader(file);assert len(r.pages)==1,f'Expected one page, got {len(r.pages)}'
 urls=[a.get_object().get('/A',{}).get('/URI') for page in r.pages for a in page.get('/Annots',[])]
-assert len(urls)==10 and all(urls),urls
+assert len(urls)==9 and all(urls),urls
 for dst in [OUT/'Ahmed_Abo_Zahra_Jobs_CV.pdf',PUBLIC/file.name,PUBLIC/'Ahmed_Abo_Zahra_Jobs_CV.pdf']:shutil.copy2(file,dst)
-print('PASS: one-page jobs CV, ten link annotations',urls)
+print('PASS: one-page jobs CV, nine link annotations',urls)

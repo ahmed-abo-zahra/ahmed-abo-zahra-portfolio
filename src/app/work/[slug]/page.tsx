@@ -98,7 +98,7 @@ export default async function ProjectPage({ params }: Props) {
 
       <section className="case-footer">
         <div><p className="eyebrow">Built with</p><ul>{project.technologies.map((technology) => <li key={technology}>{technology}</li>)}</ul></div>
-        <div className="case-actions"><a className="button button-primary" href={project.liveUrl} target="_blank" rel="noreferrer">{project.liveLabel ?? "View live site"} <span aria-hidden="true">↗</span></a>{project.sourceUrl && <a className="button button-secondary" href={project.sourceUrl} target="_blank" rel="noreferrer">View source code <ContactIcon name="github" /></a>}</div>
+        <div className="case-actions"><a className="button button-primary" href={project.liveUrl} target="_blank" rel="noreferrer">{project.liveLabel ?? "View live site"} <span aria-hidden="true">↗</span></a></div>
       </section>
       <nav className="case-next" aria-label="Continue exploring">{nextProject && <Link href={`/work/${nextProject.slug}`}><span className="eyebrow">Next project</span><strong>{nextProject.name} <span aria-hidden="true">↗</span></strong></Link>}<a className="button button-secondary" href={`mailto:${profile.email}`}>Discuss a project <ContactIcon name="email" /></a></nav>
     </main>
