@@ -105,7 +105,7 @@ export default function Home() {
         {/* The form appears only once its key is configured, so the direct routes are never replaced by a dead form. */}
         {process.env.CONTACT_FORM_KEY && <ContactForm accessKey={process.env.CONTACT_FORM_KEY} />}
       </section>
-      <footer><span>© {new Date().getFullYear()} {profile.name}</span><a href={profile.github} target="_blank" rel="noreferrer"><ContactIcon name="github" /> GitHub</a><a href={profile.linkedin} target="_blank" rel="noreferrer"><ContactIcon name="linkedin" /> LinkedIn</a></footer>
+      <footer><span>© {new Date().getFullYear()} {profile.name}</span><a href="https://codema.studio" target="_blank" rel="noopener">Co-founder of Codema Studio</a><a href={profile.github} target="_blank" rel="noreferrer"><ContactIcon name="github" /> GitHub</a><a href={profile.linkedin} target="_blank" rel="noreferrer"><ContactIcon name="linkedin" /> LinkedIn</a></footer>
     </main>
   );
 }
